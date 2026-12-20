@@ -11,14 +11,14 @@ import {
   UserList,
   Transaction,
 } from "./page";
-import Privacy from "./page/privacy";
+
 
 function App() {
   return (
     <BrowserRouter>
       <Routes>
         <Route path="sign-in" element={<SignIn />} />
-        <Route path="dashboard" element={<Dashboard />} />
+        <Route path="/" element={<Dashboard />} />
         <Route path="user-list" element={<UserList />} />
         <Route path="partner-list" element={<PartnerList />} />
         <Route path="transaction" element={<Transaction />} />
