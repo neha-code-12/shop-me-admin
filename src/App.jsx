@@ -7,7 +7,7 @@ import {
   SignIn,
   TeamManagement,
   Privacy,
-  Terms
+  Terms,
   UserList,
   Transaction,
 } from "./page";
